@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Hub | Capstone Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav>
+<h2 class="logo">Student Hub</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#shop">Shop</a></li>
+<li><a href="#notes">Notes</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+<section id="home" class="hero">
+<div>
+<h1>Welcome to <span>Student Hub</span></h1>
+<p>A Complete Web Application built using HTML, CSS & JavaScript</p>
+<button onclick="scrollPage('about')">Explore</button>
+</div>
+</section>
+<section id="about">
+<h2>About Me</h2>
+<p>Hello! I'm <b>Rajeswari</b>, a Computer Science Engineering student. I love building modern responsive websites and JavaScript applications.</p>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="box">HTML</div>
+<div class="box">CSS</div>
+<div class="box">JavaScript</div>
+<div class="box">Python</div>
+<div class="box">Java</div>
+<div class="box">SQL</div>
+</div>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<div class="cards">
+<div class="card"><h3>Task 1</h3><p>Interactive Webpage</p></div>
+<div class="card"><h3>Task 2</h3><p>Contact Form & Validation</p></div>
+<div class="card"><h3>Task 3</h3><p>Quiz & API Project</p></div>
+<div class="card"><h3>Task 4</h3><p>Portfolio Website</p></div>
+</div>
+</section>
+<section id="shop">
+<h2>Student Store</h2>
+<div class="controls">
+<input type="text" id="search" placeholder="Search Product..." onkeyup="displayProducts()">
+<select id="filter" onchange="displayProducts()">
+<option>All</option>
+<option>Electronics</option>
+<option>Accessories</option>
+</select>
+<select id="sort" onchange="displayProducts()">
+<option value="default">Sort</option>
+<option value="low">Price Low-High</option>
+<option value="high">Price High-Low</option>
+</select>
+</div>
+<div id="productList"></div>
+</section>
+<section id="notes">
+<h2>Quick Notes</h2>
+<input id="noteInput" placeholder="Write something...">
+<button onclick="addNote()">Add Note</button>
+<div id="notesList"></div>
+</section>
+<section id="contact">
+<h2>Contact Me</h2>
+<input id="name" placeholder="Name">
+<input id="email" placeholder="Email">
+<textarea id="message" placeholder="Message"></textarea>
+<button onclick="submitForm()">Send Message</button>
+<p id="output"></p>
+</section>
+<footer>
+<h3>© 2026 Student Hub</h3>
+<p>Designed by Rajeswari</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
